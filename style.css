@@ -8,7 +8,6 @@
   --accent: #7f7bff;
   --accent-2: #3fd7ff;
   --accent-3: #a95bff;
-  --success: #74f3bf;
   --shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
   --radius: 18px;
   --transition: 300ms ease;
@@ -422,10 +421,6 @@ html[data-theme="light"] .header {
   backdrop-filter: blur(12px);
 }
 
-.btn--full {
-  width: 100%;
-}
-
 .hero__visual {
   position: relative;
 }
@@ -772,13 +767,6 @@ html[data-theme="light"] .header {
   font-weight: 700;
 }
 
-.contact__grid {
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 1rem;
-  align-items: start;
-}
-
 .contact__intro p {
   color: var(--text-muted);
   margin-bottom: 1rem;
@@ -791,66 +779,6 @@ html[data-theme="light"] .header {
 
 .contact-links a {
   color: var(--text);
-}
-
-.contact-form {
-  padding: 1.25rem;
-}
-
-.field {
-  position: relative;
-  margin-bottom: 1rem;
-}
-
-.field input,
-.field textarea {
-  width: 100%;
-  border: 1px solid var(--card-border);
-  background: rgba(8, 12, 24, 0.6);
-  color: var(--text);
-  border-radius: 12px;
-  padding: 1rem 0.9rem 0.65rem;
-  outline: none;
-}
-
-html[data-theme="light"] .field input,
-html[data-theme="light"] .field textarea {
-  background: rgba(255, 255, 255, 0.75);
-}
-
-.field label {
-  position: absolute;
-  left: 0.85rem;
-  top: 0.86rem;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  transition: 200ms ease;
-  pointer-events: none;
-}
-
-.field input:focus + label,
-.field textarea:focus + label,
-.field input:not(:placeholder-shown) + label,
-.field textarea:not(:placeholder-shown) + label,
-.field input:valid + label,
-.field textarea:valid + label {
-  top: 0.34rem;
-  font-size: 0.72rem;
-  color: var(--accent-2);
-}
-
-.error {
-  color: #ff7a9f;
-  font-size: 0.78rem;
-  margin-top: 0.25rem;
-  display: block;
-  min-height: 1em;
-}
-
-.form-status {
-  margin-top: 0.7rem;
-  font-size: 0.92rem;
-  color: var(--success);
 }
 
 .footer {
@@ -913,8 +841,7 @@ html[data-theme="light"] .field textarea {
   .about__grid,
   .skills__grid,
   .projects__grid,
-  .education__grid,
-  .contact__grid {
+  .education__grid {
     grid-template-columns: 1fr;
   }
 

@@ -114,58 +114,6 @@ function runTyping() {
 }
 runTyping();
 
-// Contact form validation
-const contactForm = document.getElementById("contactForm");
-const formStatus = document.getElementById("formStatus");
-
-function setFieldError(input, message) {
-  const error = input.parentElement.querySelector(".error");
-  error.textContent = message;
-}
-
-function validateEmail(email) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-}
-
-contactForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const fields = ["name", "email", "subject", "message"].map((id) => document.getElementById(id));
-
-  let valid = true;
-  fields.forEach((field) => setFieldError(field, ""));
-
-  fields.forEach((field) => {
-    if (!field.value.trim()) {
-      setFieldError(field, "This field is required.");
-      valid = false;
-    }
-  });
-
-  const emailInput = document.getElementById("email");
-  if (emailInput.value && !validateEmail(emailInput.value.trim())) {
-    setFieldError(emailInput, "Please enter a valid email.");
-    valid = false;
-  }
-
-  if (!valid) {
-    formStatus.textContent = "Please fix the highlighted fields and try again.";
-    formStatus.style.color = "#ff7a9f";
-    return;
-  }
-
-  const name = document.getElementById("name").value.trim();
-  const email = emailInput.value.trim();
-  const subject = document.getElementById("subject").value.trim();
-  const message = document.getElementById("message").value.trim();
-  const recipient = "yaduvamsikrishna2004@gmail.com";
-  const mailSubject = `Portfolio Contact: ${subject}`;
-  const mailBody = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
-
-  formStatus.textContent = "Opening your email app to send the message.";
-  formStatus.style.color = "var(--success)";
-  window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
-});
-
 // Project filtering
 const filterButtons = [...document.querySelectorAll(".filter-btn")];
 const projectCards = [...document.querySelectorAll(".project-card")];
