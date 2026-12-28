@@ -483,6 +483,16 @@ html[data-theme="light"] .header {
   color: var(--text-muted);
 }
 
+.about__role strong {
+  display: block;
+  color: var(--accent-2);
+}
+
+.about__role span {
+  display: block;
+  margin-top: 0.2rem;
+}
+
 .about__stats {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
