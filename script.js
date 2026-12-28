@@ -153,9 +153,17 @@ contactForm.addEventListener("submit", (event) => {
     return;
   }
 
-  formStatus.textContent = "Message validated successfully. Connect this form to Formspree or Netlify Forms to receive messages.";
+  const name = document.getElementById("name").value.trim();
+  const email = emailInput.value.trim();
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
+  const recipient = "yaduvamsikrishna2004@gmail.com";
+  const mailSubject = `Portfolio Contact: ${subject}`;
+  const mailBody = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+
+  formStatus.textContent = "Opening your email app to send the message.";
   formStatus.style.color = "var(--success)";
-  contactForm.reset();
+  window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
 });
 
 // Project filtering

@@ -711,6 +711,39 @@ html[data-theme="light"] .header {
   margin-top: 0.35rem;
 }
 
+.timeline-item h3 {
+  font-family: Poppins, sans-serif;
+}
+
+.timeline-item .experience-role {
+  color: var(--text);
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+.timeline-item .experience-duration {
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
+.experience-project {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--card-border);
+}
+
+.experience-project h4 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.timeline-item .experience-project .project-tech {
+  color: var(--accent-2);
+  font-weight: 600;
+  margin-top: 0.7rem;
+}
+
 .education__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
